@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishant — Senior Graphic Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Mouse Glow -->
+  <div class="mouse-glow" id="mouseGlow"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">N</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-orb orb1"></div>
+    <div class="hero-bg-orb orb2"></div>
+    <div class="hero-bg-orb orb3"></div>
+    <div class="floating-shapes">
+      <div class="shape shape1"></div>
+      <div class="shape shape2"></div>
+      <div class="shape shape3"></div>
+      <div class="shape shape4"></div>
+      <div class="shape shape5"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-hello reveal-up">Hello, I'm</p>
+      <h1 class="hero-name reveal-up">NISHANT</h1>
+      <h2 class="hero-title reveal-up">Senior Graphic Designer</h2>
+      <p class="hero-typed reveal-up">I <span id="typedText"></span></p>
+      <div class="hero-btns reveal-up">
+        <a href="#work" class="btn-primary">View Work <span>→</span></a>
+        <a href="#contact" class="btn-outline">Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-ring ring1"></div>
+      <div class="hero-ring ring2"></div>
+      <div class="hero-ring ring3"></div>
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar-glow"></div>
+        <div class="hero-avatar-placeholder">
+          <span>N</span>
+        </div>
+      </div>
+      <div class="floating-badge badge1">Ps</div>
+      <div class="floating-badge badge2">Ai</div>
+      <div class="floating-badge badge3">Fg</div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-label reveal-up">About Me</div>
+    <div class="about-grid">
+      <div class="about-card glass reveal-left">
+        <div class="about-avatar-wrap">
+          <div class="about-avatar-glow"></div>
+          <div class="about-avatar-placeholder"><span>N</span></div>
+          <div class="about-badge">Senior Designer</div>
+        </div>
+        <div class="about-signature">Nishant</div>
+        <div class="about-stat-row">
+          <div class="about-stat"><span class="stat-num" data-target="3">0</span>+<p>Years Exp.</p></div>
+          <div class="about-stat"><span class="stat-num" data-target="150">0</span>+<p>Projects</p></div>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <h2>Designing Brands,<br><span class="gradient-text">Creating Impact.</span></h2>
+        <p>I'm Nishant, a passionate Senior Graphic Designer with a strong eye for detail and a love for creating visuals that speak. I believe in designing with purpose and delivering beyond expectations.</p>
+        <ul class="about-exp-list">
+          <li><span class="dot"></span> Worked at <strong>Eye4Future, Mohali</strong> as Junior Graphic Designer</li>
+          <li><span class="dot"></span> Currently working as <strong>Senior Graphic Designer</strong></li>
+        </ul>
+        <div class="about-stats-row">
+          <div class="astat"><span class="stat-num" data-target="3">0</span>+<p>Years Experience</p></div>
+          <div class="astat"><span class="stat-num" data-target="150">0</span>+<p>Projects Completed</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="section-label reveal-up">My Skills</div>
+    <h2 class="section-title reveal-up">Tools I Use &amp; Master</h2>
+    <div class="skills-grid">
+      <div class="skill-card glass reveal-up" style="--delay:0.1s">
+        <div class="skill-icon ps">Ps</div>
+        <p>Photoshop</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+      </div>
+      <div class="skill-card glass reveal-up" style="--delay:0.2s">
+        <div class="skill-icon ai">Ai</div>
+        <p>Illustrator</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-card glass reveal-up" style="--delay:0.3s">
+        <div class="skill-icon fg">Fg</div>
+        <p>Figma</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-card glass reveal-up" style="--delay:0.4s">
+        <div class="skill-icon id">Id</div>
+        <p>InDesign</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill-card glass reveal-up" style="--delay:0.5s">
+        <div class="skill-icon ae">Ae</div>
+        <p>After Effects</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill-card glass reveal-up" style="--delay:0.6s">
+        <div class="skill-icon pr">Pr</div>
+        <p>Premiere Pro</p>
+        <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="work">
+    <div class="section-label reveal-up">Featured Work</div>
+    <h2 class="section-title reveal-up">Selected Projects</h2>
+    <div class="portfolio-filters reveal-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+      <button class="filter-btn" data-filter="ui">UI Design</button>
+      <button class="filter-btn" data-filter="print">Print</button>
+      <button class="filter-btn" data-filter="motion">Motion</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item reveal-up" data-category="branding" style="--delay:0.1s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p1"><span>Brand Identity</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>Brand Identity</h3>
+          <p>Branding</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+      <div class="portfolio-item reveal-up" data-category="social" style="--delay:0.2s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p2"><span>Social Media</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>Social Media Design</h3>
+          <p>Social Media</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+      <div class="portfolio-item reveal-up" data-category="print" style="--delay:0.3s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p3"><span>Poster Design</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>Poster Design</h3>
+          <p>Print</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+      <div class="portfolio-item reveal-up" data-category="ui" style="--delay:0.4s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p4"><span>UI Design</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>UI Design</h3>
+          <p>UI Design</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+      <div class="portfolio-item reveal-up" data-category="motion" style="--delay:0.5s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p5"><span>Motion Graphics</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>Motion Graphics</h3>
+          <p>Motion</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+      <div class="portfolio-item reveal-up" data-category="branding" style="--delay:0.6s">
+        <div class="portfolio-img">
+          <div class="portfolio-placeholder p6"><span>Packaging</span></div>
+        </div>
+        <div class="portfolio-overlay">
+          <h3>Packaging Design</h3>
+          <p>Branding</p>
+          <a href="#" class="portfolio-link">View →</a>
+        </div>
+      </div>
+    </div>
+    <div class="center-btn reveal-up">
+      <a href="#" class="btn-primary">View All Projects <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience" id="experience">
+    <div class="section-label reveal-up">My Journey</div>
+    <h2 class="section-title reveal-up">Experience Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-item reveal-left">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">2024 — Present</span>
+          <h3>Senior Graphic Designer</h3>
+          <p class="timeline-company">Oditi</p>
+          <p>Leading brand identity projects, UI/UX design, and motion graphics for global clients. Delivering premium visual solutions that drive results.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-right">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">2022 — 2024</span>
+          <h3>Junior Graphic Designer</h3>
+          <p class="timeline-company">Eye4Future, Mohali</p>
+          <p>Worked on branding, social media creatives, print design, and digital marketing assets. Collaborated with cross-functional teams to deliver impactful designs.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="section-label reveal-up">What I Do</div>
+    <h2 class="section-title reveal-up">Services</h2>
+    <div class="services-grid">
+      <div class="service-card glass reveal-up" style="--delay:0.1s">
+        <div class="service-icon">✦</div>
+        <h3>Brand Identity</h3>
+        <p>Unique logos and brand systems that represent your vision and leave a lasting impression.</p>
+      </div>
+      <div class="service-card glass reveal-up" style="--delay:0.2s">
+        <div class="service-icon">◈</div>
+        <h3>Social Media</h3>
+        <p>Creative posts, stories, and campaigns that engage your audience and grow your brand.</p>
+      </div>
+      <div class="service-card glass reveal-up" style="--delay:0.3s">
+        <div class="service-icon">⬡</div>
+        <h3>UI/UX Design</h3>
+        <p>Beautiful, user-centered interfaces that deliver results and elevate digital experiences.</p>
+      </div>
+      <div class="service-card glass reveal-up" style="--delay:0.4s">
+        <div class="service-icon">▣</div>
+        <h3>Poster Design</h3>
+        <p>Stunning posters for events, promotions, and campaigns that bring ideas to life.</p>
+      </div>
+      <div class="service-card glass reveal-up" style="--delay:0.5s">
+        <div class="service-icon">◉</div>
+        <h3>Motion Graphics</h3>
+        <p>Animated visuals and video content that captivate and communicate your message.</p>
+      </div>
+      <div class="service-card glass reveal-up" style="--delay:0.6s">
+        <div class="service-icon">◆</div>
+        <h3>Print Design</h3>
+        <p>Brochures, packaging, and print materials crafted with precision and premium quality.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-label reveal-up">Kind Words</div>
+    <h2 class="section-title reveal-up">What Clients Say</h2>
+    <div class="testimonials-slider reveal-up">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card glass">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Nishant transformed our brand completely. His creativity and attention to detail are unmatched. The final designs exceeded every expectation we had."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div><strong>Rahul Sharma</strong><span>CEO, TechStart India</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Working with Nishant was an absolute pleasure. He understood our vision instantly and delivered stunning social media creatives that boosted our engagement by 300%."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div><strong>Priya Mehta</strong><span>Marketing Head, GrowthCo</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"The brand identity Nishant created for us is simply phenomenal. Professional, creative, and always on time. Highly recommend for any design project."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div><strong>Arjun Kapoor</strong><span>Founder, DesignHub</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Nishant's UI/UX work for our app was incredible. He brought a fresh perspective and the user experience improved dramatically after his redesign."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div><strong>Sneha Patel</strong><span>Product Manager, AppVenture</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="Previous">‹</button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn" id="nextBtn" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-label reveal-up">Get In Touch</div>
+    <h2 class="section-title reveal-up">Let's Work Together</h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="contact-item glass">
+          <span class="contact-icon">✉</span>
+          <div><strong>Email</strong><p><a href="mailto:nmgraphic778@gmail.com" style="color:var(--purple-light);text-decoration:none;"></a>nmgraphic778@gmail.com</a></p></div>
+        </div>
+        <div class="contact-item glass">
+          <span class="contact-icon">📍</span>
+          <div><strong>Location</strong><p>Mohali, Punjab, India</p></div>
+        </div>
+        <div class="contact-item glass">
+          <span class="contact-icon">⚡</span>
+          <div><strong>Availability</strong><p>Open for freelance projects</p></div>
+        </div>
+      </div>
+      <form class="contact-form glass reveal-right" id="contactForm" action="mailto:nmgraphic778@gmail.com" method="POST" enctype="text/plain">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Your Email</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" placeholder=" " required />
+          <label for="subject">Subject</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="5" placeholder=" " required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Message <span>→</span></button>
+        <div class="form-success" id="formSuccess">Message sent! I'll get back to you soon. ✓</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-logo">N</div>
+      <p>Crafting visuals that communicate, connect &amp; convert.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Behance">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.5 11.5c1.1 0 2-.9 2-2s-.9-2-2-2H4v4h3.5zm.5 1.5H4v4.5h4c1.4 0 2.5-1.1 2.5-2.25S9.4 13 8 13zm8-5.5h4v1h-4v-1zm2 1.5c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5c1.8 0 3.3-1 4.1-2.5h-2c-.4.6-1.2 1-2.1 1-1.3 0-2.3-.9-2.5-2H22c0-.2.1-.3.1-.5 0-2.5-2-4.5-4.1-4.5zm-2.3 3.5c.2-1 1.1-1.8 2.3-1.8s2.1.8 2.3 1.8h-4.6z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Dribbble">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Nishant. All rights reserved.</p>
+      <p>Designed &amp; Built with ♥</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
