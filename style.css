@@ -301,8 +301,9 @@ body {
   background-clip: text;
   margin-bottom: 0.5rem;
   letter-spacing: 0.02em;
-  white-space: nowrap;
+  white-space: normal;
   overflow: visible;
+  word-break: keep-all;
 }
 
 .hero-title {
@@ -1075,6 +1076,7 @@ body {
   .hero { flex-direction: column; text-align: center; padding-top: 10rem; }
   .hero-content { max-width: 100%; }
   .hero-btns { justify-content: center; }
+  .hero-name { font-size: clamp(2.8rem, 8vw, 5rem); }
   .hero-visual { width: 300px; height: 300px; }
   .ring1 { width: 280px; height: 280px; }
   .ring2 { width: 220px; height: 220px; }
@@ -1088,6 +1090,7 @@ body {
   .nav-links.open { display: flex; }
   .hamburger { display: flex; }
   .nav-cta { display: none; }
+  .hero-name { font-size: clamp(2.5rem, 11vw, 3.5rem); }
   .portfolio-grid { grid-template-columns: 1fr; }
   .timeline::before { left: 20px; }
   .timeline-item, .timeline-item:nth-child(even) { padding: 0 0 0 3.5rem; justify-content: flex-start; }
@@ -1100,7 +1103,7 @@ body {
 }
 
 @media (max-width: 480px) {
-  .hero-name { font-size: clamp(2.8rem, 14vw, 4rem); white-space: normal; letter-spacing: -0.03em; }
+  .hero-name { font-size: clamp(2.2rem, 12vw, 3rem); white-space: normal; letter-spacing: -0.01em; }
   .section-title { font-size: 1.8rem; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .testimonial-card { padding: 2rem 1.5rem; }
